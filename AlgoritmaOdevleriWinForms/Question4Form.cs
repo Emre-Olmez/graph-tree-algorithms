@@ -34,7 +34,7 @@ public sealed class Question4Form : Form
 
     public Question4Form()
     {
-        Text = "Soru 4 - GÃ¼l Kremi Teslimat RotasÄ±";
+        Text = "Soru 4 - Gül Kremi Teslimat Rotası";
         StartPosition = FormStartPosition.CenterParent;
         Size = new Size(1200, 760);
 
@@ -53,10 +53,10 @@ public sealed class Question4Form : Form
         _orderCountSelector.Maximum = 12;
         _orderCountSelector.Value = 8;
 
-        topPanel.Controls.Add(new Label { Text = "SipariÅŸ NoktasÄ± SayÄ±sÄ±:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
+        topPanel.Controls.Add(new Label { Text = "Sipariş Noktası Sayısı:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
         topPanel.Controls.Add(_orderCountSelector);
-        topPanel.Controls.Add(CreateButton("Rastgele SipariÅŸ Ãœret", GenerateOrders));
-        topPanel.Controls.Add(CreateButton("RotayÄ± Hesapla", CalculateRoutes));
+        topPanel.Controls.Add(CreateButton("Rastgele Sipariş Üret", GenerateOrders));
+        topPanel.Controls.Add(CreateButton("Rotayı Hesapla", CalculateRoutes));
         topPanel.Controls.Add(CreateButton("Temizle", ResetScenario));
 
         _outputTextBox.Dock = DockStyle.Bottom;
@@ -153,7 +153,7 @@ public sealed class Question4Form : Form
             _todayOrders.Add(_random.Next(2, 21));
         }
 
-        _outputTextBox.Text = "BugÃ¼nkÃ¼ sipariÅŸ noktalarÄ±: " +
+        _outputTextBox.Text = "Bugünkü sipariş noktaları: " +
                               string.Join(", ", _todayOrders.OrderBy(x => x).Select(id => _graph.Nodes[id].Name));
         _canvas.Invalidate();
     }
@@ -166,7 +166,7 @@ public sealed class Question4Form : Form
         // Her hesaplamada 4 yeni arac rota nesnesi uretilir.
         for (var i = 0; i < 4; i++)
         {
-            _routes.Add(new VehicleRoute($"AraÃ§ {i + 1}", _routeColors[i]));
+            _routes.Add(new VehicleRoute($"Araç {i + 1}", _routeColors[i]));
         }
 
         // Atanmamis tum siparisler burada takip edilir.
@@ -224,7 +224,7 @@ public sealed class Question4Form : Form
     {
         var lines = new List<string>
         {
-            "BugÃ¼nkÃ¼ sipariÅŸ noktalarÄ±: " + string.Join(", ", _todayOrders.OrderBy(x => x).Select(id => _graph.Nodes[id].Name)),
+            "Bugünkü sipariş noktaları: " + string.Join(", ", _todayOrders.OrderBy(x => x).Select(id => _graph.Nodes[id].Name)),
             ""
         };
 

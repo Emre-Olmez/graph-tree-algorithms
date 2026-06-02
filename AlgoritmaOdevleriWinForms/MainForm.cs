@@ -6,7 +6,7 @@ public sealed class MainForm : Form
     public MainForm()
     {
         // Pencerenin temel gorunum ayarlari.
-        Text = "Algoritma Ã–devleri";
+        Text = "Algoritma Ödevleri";
         StartPosition = FormStartPosition.CenterScreen;
         Size = new Size(420, 340);
         MinimumSize = new Size(420, 340);
@@ -14,7 +14,7 @@ public sealed class MainForm : Form
         // Kullaniciya ekranin ne oldugunu anlatan ust baslik.
         var titleLabel = new Label
         {
-            Text = "Algoritma Ã–devleri Ana MenÃ¼",
+            Text = "Algoritma Ödevleri Ana Menü",
             Dock = DockStyle.Top,
             Height = 50,
             TextAlign = ContentAlignment.MiddleCenter,
@@ -37,11 +37,11 @@ public sealed class MainForm : Form
         }
 
         // Her buton ilgili soru formunu modal olarak acar.
-        buttonPanel.Controls.Add(CreateButton("Soru 1 - Ä°kili AÄŸaÃ§", () => new Question1Form().ShowDialog(this)), 0, 0);
-        buttonPanel.Controls.Add(CreateButton("Soru 2 - KÄ±rmÄ±zÄ± Siyah AÄŸaÃ§", () => new Question2Form().ShowDialog(this)), 0, 1);
-        buttonPanel.Controls.Add(CreateButton("Soru 3 - HÄ±zlÄ± Tren Otomasyonu", () => new Question3Form().ShowDialog(this)), 0, 2);
-        buttonPanel.Controls.Add(CreateButton("Soru 4 - GÃ¼l Kremi Rota Planlama", () => new Question4Form().ShowDialog(this)), 0, 3);
-        buttonPanel.Controls.Add(CreateButton("Soru 11 - AÄŸ GÃ¼venliÄŸi Graf Analizi", () => new Question11Form().ShowDialog(this)), 0, 4);
+        buttonPanel.Controls.Add(CreateButton("Soru 1 - İkili Arama Ağacı", () => new Question1Form().ShowDialog(this)), 0, 0);
+        buttonPanel.Controls.Add(CreateButton("Soru 2 - Kırmızı-Siyah Ağaç", () => new Question2Form().ShowDialog(this)), 0, 1);
+        buttonPanel.Controls.Add(CreateButton("Soru 3 - Hızlı Tren Otomasyonu", () => new Question3Form().ShowDialog(this)), 0, 2);
+        buttonPanel.Controls.Add(CreateButton("Soru 4 - Gül Kremi Teslimat Rotası", () => new Question4Form().ShowDialog(this)), 0, 3);
+        buttonPanel.Controls.Add(CreateButton("Soru 11 - Ağ Güvenliği Saldırı Analizi", () => new Question11Form().ShowDialog(this)), 0, 4);
 
         // Son olarak olusturulan kontroller forma eklenir.
         Controls.Add(buttonPanel);

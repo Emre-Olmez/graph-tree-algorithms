@@ -25,7 +25,7 @@ public sealed class Question2Form : Form
 
     public Question2Form()
     {
-        Text = "Soru 2 - KÄ±rmÄ±zÄ± Siyah AÄŸaÃ§";
+        Text = "Soru 2 - Kırmızı-Siyah Ağaç";
         StartPosition = FormStartPosition.CenterParent;
         Size = new Size(1100, 700);
 
@@ -53,7 +53,7 @@ public sealed class Question2Form : Form
         _canvas.Dock = DockStyle.Fill;
         _canvas.Paint += CanvasOnPaint;
 
-        topPanel.Controls.Add(new Label { Text = "DeÄŸer:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
+        topPanel.Controls.Add(new Label { Text = "Değer:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
         topPanel.Controls.Add(_valueTextBox);
         topPanel.Controls.Add(CreateButton("Ekle", AddValue));
         topPanel.Controls.Add(CreateButton("Sil", DeleteValue));
@@ -108,7 +108,7 @@ public sealed class Question2Form : Form
 
         _tree.Delete(value);
         _highlightValue = null;
-        _statusLabel.Text = $"{value} silme iÅŸlemi uygulandÄ±.";
+        _statusLabel.Text = $"{value} silme işlemi uygulandı.";
         ShowTraversal("Inorder", _tree.Inorder());
         _canvas.Invalidate();
     }
@@ -123,7 +123,7 @@ public sealed class Question2Form : Form
 
         var found = _tree.Contains(value);
         _highlightValue = found ? value : null;
-        _statusLabel.Text = found ? $"{value} bulundu." : $"{value} bulunamadÄ±.";
+        _statusLabel.Text = found ? $"{value} bulundu." : $"{value} bulunamadı.";
         _canvas.Invalidate();
     }
 
@@ -133,7 +133,7 @@ public sealed class Question2Form : Form
         _tree.Clear();
         _highlightValue = null;
         _outputTextBox.Clear();
-        _statusLabel.Text = "AÄŸaÃ§ temizlendi.";
+        _statusLabel.Text = "Ağaç temizlendi.";
         _canvas.Invalidate();
     }
 
@@ -142,7 +142,7 @@ public sealed class Question2Form : Form
     {
         if (!int.TryParse(_valueTextBox.Text, out value))
         {
-            MessageBox.Show("LÃ¼tfen tam sayÄ± giriniz.");
+            MessageBox.Show("Lütfen tam sayı giriniz.");
             return false;
         }
 
@@ -164,7 +164,7 @@ public sealed class Question2Form : Form
         // Sentinel kok ise agac gercekten bostur.
         if (_tree.Root == _tree.Nil)
         {
-            e.Graphics.DrawString("AÄŸaÃ§ boÅŸ.", Font, Brushes.Gray, 20, 20);
+            e.Graphics.DrawString("Ağaç boş.", Font, Brushes.Gray, 20, 20);
             return;
         }
 

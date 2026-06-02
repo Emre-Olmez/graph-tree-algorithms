@@ -19,7 +19,7 @@ public sealed class Question11Form : Form
 
     public Question11Form()
     {
-        Text = "Soru 11 - AÄŸ GÃ¼venliÄŸi SaldÄ±rÄ± Analizi";
+        Text = "Soru 11 - Ağ Güvenliği Saldırı Analizi";
         StartPosition = FormStartPosition.CenterParent;
         Size = new Size(1000, 700);
 
@@ -33,7 +33,7 @@ public sealed class Question11Form : Form
             Padding = new Padding(10)
         };
 
-        topPanel.Controls.Add(CreateButton("Kritik DÃ¼ÄŸÃ¼mleri Bul", AnalyzeGraph));
+        topPanel.Controls.Add(CreateButton("Kritik Düğümleri Bul", AnalyzeGraph));
 
         _outputTextBox.Dock = DockStyle.Bottom;
         _outputTextBox.Multiline = true;
@@ -55,9 +55,9 @@ public sealed class Question11Form : Form
         var nodeNames = _criticalNodes.Select(id => _graph.Nodes[id].Name).OrderBy(x => x).ToList();
 
         _outputTextBox.Text =
-            "Kritik dÃ¼ÄŸÃ¼mler aÄŸdan Ã§Ä±karÄ±lÄ±rsa bazÄ± alt aÄŸlar eriÅŸilemez hale gelir." +
+            "Kritik düğümler ağdan çıkarılırsa bazı alt ağlar erişilemez hale gelir." +
             Environment.NewLine + Environment.NewLine +
-            "Bulunan kritik dÃ¼ÄŸÃ¼mler: " + (nodeNames.Count == 0 ? "Yok" : string.Join(", ", nodeNames));
+            "Bulunan kritik düğümler: " + (nodeNames.Count == 0 ? "Yok" : string.Join(", ", nodeNames));
 
         _canvas.Invalidate();
     }

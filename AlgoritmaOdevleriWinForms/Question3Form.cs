@@ -29,7 +29,7 @@ public sealed class Question3Form : Form
 
     public Question3Form()
     {
-        Text = "Soru 3 - HÄ±zlÄ± Tren Otomasyonu";
+        Text = "Soru 3 - Hızlı Tren Otomasyonu";
         StartPosition = FormStartPosition.CenterParent;
         Size = new Size(900, 600);
 
@@ -50,7 +50,7 @@ public sealed class Question3Form : Form
         // Olay tipi sadece listeden secilsin diye DropDownList kullanilir.
         _typeComboBox.Width = 100;
         _typeComboBox.DropDownStyle = ComboBoxStyle.DropDownList;
-        _typeComboBox.Items.AddRange(new object[] { "KalkÄ±ÅŸ", "VarÄ±ÅŸ" });
+        _typeComboBox.Items.AddRange(new object[] { "Kalkış", "Varış" });
         _typeComboBox.SelectedIndex = 0;
 
         topPanel.Controls.Add(new Label { Text = "Tren:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
@@ -60,8 +60,8 @@ public sealed class Question3Form : Form
         topPanel.Controls.Add(new Label { Text = "Olay:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
         topPanel.Controls.Add(_typeComboBox);
         topPanel.Controls.Add(CreateButton("Sefer Ekle", AddEvent));
-        topPanel.Controls.Add(CreateButton("SÄ±radaki Olay", PeekNextEvent));
-        topPanel.Controls.Add(CreateButton("OlayÄ± Ä°ÅŸle", ProcessNextEvent));
+        topPanel.Controls.Add(CreateButton("Sıradaki Olay", PeekNextEvent));
+        topPanel.Controls.Add(CreateButton("Olayı İşle", ProcessNextEvent));
         topPanel.Controls.Add(CreateButton("Temizle", ClearAll));
 
         // Sol taraf bekleyen olaylari, sag taraf loglari gosterir.
@@ -79,9 +79,9 @@ public sealed class Question3Form : Form
         _logTextBox.ScrollBars = ScrollBars.Vertical;
 
         split.Panel1.Controls.Add(_scheduleListBox);
-        split.Panel1.Controls.Add(new Label { Text = "ZamanlanmÄ±ÅŸ Olaylar", Dock = DockStyle.Top, Height = 28, TextAlign = ContentAlignment.MiddleCenter });
+        split.Panel1.Controls.Add(new Label { Text = "Zamanlanmış Olaylar", Dock = DockStyle.Top, Height = 28, TextAlign = ContentAlignment.MiddleCenter });
         split.Panel2.Controls.Add(_logTextBox);
-        split.Panel2.Controls.Add(new Label { Text = "Ä°ÅŸlem GÃ¼nlÃ¼ÄŸÃ¼", Dock = DockStyle.Top, Height = 28, TextAlign = ContentAlignment.MiddleCenter });
+        split.Panel2.Controls.Add(new Label { Text = "İşlem Günlüğü", Dock = DockStyle.Top, Height = 28, TextAlign = ContentAlignment.MiddleCenter });
 
         Controls.Add(split);
         Controls.Add(topPanel);
@@ -109,7 +109,7 @@ public sealed class Question3Form : Form
 
         if (!TimeOnly.TryParse(_timeTextBox.Text, out var time))
         {
-            MessageBox.Show("Saat bilgisini HH:mm formatÄ±nda giriniz.");
+            MessageBox.Show("Saat bilgisini HH:mm formatında giriniz.");
             return;
         }
 
@@ -128,11 +128,11 @@ public sealed class Question3Form : Form
     {
         if (TryPeekActiveEvent(out var trainEvent))
         {
-            AppendLog($"SÄ±radaki olay: {trainEvent}");
+            AppendLog($"Sıradaki olay: {trainEvent}");
         }
         else
         {
-            AppendLog("SÄ±rada bekleyen olay yok.");
+            AppendLog("Sırada bekleyen olay yok.");
         }
     }
 
@@ -141,12 +141,12 @@ public sealed class Question3Form : Form
     {
         if (TryDequeueActiveEvent(out var trainEvent))
         {
-            AppendLog($"Ä°ÅŸlendi: {trainEvent}");
+            AppendLog($"İşlendi: {trainEvent}");
             RefreshSchedule();
         }
         else
         {
-            AppendLog("Ä°ÅŸlenecek olay kalmadÄ±.");
+            AppendLog("İşlenecek olay kalmadı.");
         }
     }
 
