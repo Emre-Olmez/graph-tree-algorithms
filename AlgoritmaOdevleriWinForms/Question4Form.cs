@@ -2,24 +2,43 @@ using System.Drawing.Drawing2D;
 
 namespace AlgoritmaOdevleriWinForms;
 
+// Ag uzerindeki siparis noktalarina 4 aracin rota dagitimini gosteren form.
 public sealed class Question4Form : Form
 {
+    // Yol agirliklariyla birlikte teslimat agi.
     private readonly WeightedGraph _graph = new();
+
+    // Gunluk kac siparis noktasi olusacagini secen sayisal girdi.
     private readonly NumericUpDown _orderCountSelector = new();
+
+    // Hesaplanan rota ozetlerini gosterir.
     private readonly TextBox _outputTextBox = new();
+
+    // Grafin ve arac rotalarinin cizildigi alan.
     private readonly CanvasPanel _canvas = new();
+
+    // Rastgele siparis noktasi secimi icin.
     private readonly Random _random = new();
+
+    // O gun servis verilecek dugumlerin id kumesi.
     private readonly HashSet<int> _todayOrders = new();
+
+    // Her arac icin hesaplanan rota bilgisi.
     private readonly List<VehicleRoute> _routes = new();
+
+    // Cizimde araclari ayirt etmek icin kullanilan renkler.
     private readonly Color[] _routeColors = { Color.Red, Color.Blue, Color.Green, Color.Purple };
+
+    // Merkez depo her zaman 1 numarali dugumdur.
     private const int DepotId = 1;
 
     public Question4Form()
     {
-        Text = "Soru 4 - Gül Kremi Teslimat Rotası";
+        Text = "Soru 4 - GÃ¼l Kremi Teslimat RotasÄ±";
         StartPosition = FormStartPosition.CenterParent;
         Size = new Size(1200, 760);
 
+        // Uygulamada kullanilacak sabit graf yapisi kurulur.
         BuildGraph();
 
         var topPanel = new FlowLayoutPanel
@@ -29,14 +48,15 @@ public sealed class Question4Form : Form
             Padding = new Padding(10)
         };
 
+        // Siparis sayisi sinirlanir ki ekrandaki noktalardan fazla secim olmasin.
         _orderCountSelector.Minimum = 4;
         _orderCountSelector.Maximum = 12;
         _orderCountSelector.Value = 8;
 
-        topPanel.Controls.Add(new Label { Text = "Sipariş Noktası Sayısı:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
+        topPanel.Controls.Add(new Label { Text = "SipariÅŸ NoktasÄ± SayÄ±sÄ±:", AutoSize = true, Padding = new Padding(0, 10, 0, 0) });
         topPanel.Controls.Add(_orderCountSelector);
-        topPanel.Controls.Add(CreateButton("Rastgele Sipariş Üret", GenerateOrders));
-        topPanel.Controls.Add(CreateButton("Rotayı Hesapla", CalculateRoutes));
+        topPanel.Controls.Add(CreateButton("Rastgele SipariÅŸ Ãœret", GenerateOrders));
+        topPanel.Controls.Add(CreateButton("RotayÄ± Hesapla", CalculateRoutes));
         topPanel.Controls.Add(CreateButton("Temizle", ResetScenario));
 
         _outputTextBox.Dock = DockStyle.Bottom;
@@ -53,6 +73,7 @@ public sealed class Question4Form : Form
         Controls.Add(topPanel);
     }
 
+    // Tekrarlayan buton olusturma kodunu tek metoda toplar.
     private Button CreateButton(string text, Action action)
     {
         var button = new Button
@@ -66,6 +87,7 @@ public sealed class Question4Form : Form
         return button;
     }
 
+    // Teslimat senaryosunda kullanilan sabit grafin dugum ve kenarlarini kurar.
     private void BuildGraph()
     {
         var points = new[]
@@ -97,6 +119,7 @@ public sealed class Question4Form : Form
             _graph.AddNode(node);
         }
 
+        // Kenarlar iki yonlu olarak eklenir; agirliklar mesafeden hesaplanacaktir.
         AddEdge(1, 2); AddEdge(1, 3);
         AddEdge(2, 4); AddEdge(2, 5); AddEdge(3, 6); AddEdge(3, 7);
         AddEdge(4, 8); AddEdge(4, 9); AddEdge(5, 9); AddEdge(5, 10);
@@ -109,6 +132,7 @@ public sealed class Question4Form : Form
         AddEdge(14, 15); AddEdge(15, 16); AddEdge(17, 18); AddEdge(18, 19); AddEdge(19, 20);
     }
 
+    // Iki nokta arasindaki dogrusal mesafeyi agirlik kabul ederek cift yonlu kenar ekler.
     private void AddEdge(int from, int to)
     {
         var fromPoint = _graph.Nodes[from].Position;
@@ -117,30 +141,35 @@ public sealed class Question4Form : Form
         _graph.AddUndirectedEdge(from, to, distance);
     }
 
+    // O gun teslim edilecek siparis dugumlerini rastgele secer.
     private void GenerateOrders()
     {
         _todayOrders.Clear();
         _routes.Clear();
 
+        // 1 numarali merkez secilmez; bu yuzden 2..20 araligindan secim yapilir.
         while (_todayOrders.Count < (int)_orderCountSelector.Value)
         {
             _todayOrders.Add(_random.Next(2, 21));
         }
 
-        _outputTextBox.Text = "Bugünkü sipariş noktaları: " +
+        _outputTextBox.Text = "BugÃ¼nkÃ¼ sipariÅŸ noktalarÄ±: " +
                               string.Join(", ", _todayOrders.OrderBy(x => x).Select(id => _graph.Nodes[id].Name));
         _canvas.Invalidate();
     }
 
+    // Basit acgozlu yaklasimla siparis noktalarini 4 araca dagitir.
     private void CalculateRoutes()
     {
         _routes.Clear();
 
+        // Her hesaplamada 4 yeni arac rota nesnesi uretilir.
         for (var i = 0; i < 4; i++)
         {
-            _routes.Add(new VehicleRoute($"Araç {i + 1}", _routeColors[i]));
+            _routes.Add(new VehicleRoute($"AraÃ§ {i + 1}", _routeColors[i]));
         }
 
+        // Atanmamis tum siparisler burada takip edilir.
         var unassigned = new HashSet<int>(_todayOrders);
 
         while (unassigned.Count > 0)
@@ -155,6 +184,7 @@ public sealed class Question4Form : Form
                 var bestTarget = -1;
                 PathResult? bestPath = null;
 
+                // Her arac icin en yakin henuz atanmamis siparis secilir.
                 foreach (var candidate in unassigned)
                 {
                     var path = _graph.GetShortestPath(route.CurrentNodeId, candidate);
@@ -175,6 +205,7 @@ public sealed class Question4Form : Form
             }
         }
 
+        // Son olarak her arac depoya geri doner.
         foreach (var route in _routes)
         {
             if (route.CurrentNodeId != DepotId)
@@ -188,11 +219,12 @@ public sealed class Question4Form : Form
         _canvas.Invalidate();
     }
 
+    // Hesaplanan rotalari kullaniciya metin olarak ozetler.
     private string BuildRouteSummary()
     {
         var lines = new List<string>
         {
-            "Bugünkü sipariş noktaları: " + string.Join(", ", _todayOrders.OrderBy(x => x).Select(id => _graph.Nodes[id].Name)),
+            "BugÃ¼nkÃ¼ sipariÅŸ noktalarÄ±: " + string.Join(", ", _todayOrders.OrderBy(x => x).Select(id => _graph.Nodes[id].Name)),
             ""
         };
 
@@ -207,6 +239,7 @@ public sealed class Question4Form : Form
         return string.Join(Environment.NewLine, lines);
     }
 
+    // Siparisleri, rotalari ve cikti ekranini sifirlar.
     private void ResetScenario()
     {
         _todayOrders.Clear();
@@ -215,11 +248,13 @@ public sealed class Question4Form : Form
         _canvas.Invalidate();
     }
 
+    // Grafi, siparis dugumlerini ve arac rotalarini ayni anda cizer.
     private void CanvasOnPaint(object? sender, PaintEventArgs e)
     {
         e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
         e.Graphics.Clear(Color.White);
 
+        // Once tum sabit yol altyapisi acik gri ile cizilir.
         foreach (var edge in _graph.Edges)
         {
             var from = _graph.Nodes[edge.From].Position;
@@ -227,6 +262,7 @@ public sealed class Question4Form : Form
             e.Graphics.DrawLine(Pens.LightGray, from, to);
         }
 
+        // Sonra araclara ait secilen rotalar belirgin renklerle cizilir.
         foreach (var route in _routes)
         {
             using var pen = new Pen(route.RouteColor, 3);
@@ -241,6 +277,7 @@ public sealed class Question4Form : Form
             }
         }
 
+        // En ustte dugumler cizilir ki rotalarin ustunde okunakli kalsin.
         foreach (var node in _graph.Nodes.Values)
         {
             var rect = new RectangleF(node.Position.X - 18, node.Position.Y - 18, 36, 36);
@@ -258,19 +295,29 @@ public sealed class Question4Form : Form
             e.Graphics.FillEllipse(fillBrush, rect);
             e.Graphics.DrawEllipse(Pens.Black, rect);
 
+            // Merkez icin uzun isim yerine kisa etiket kullanilir.
             var label = node.Name == "Merkez" ? "M" : node.Id.ToString();
             var size = e.Graphics.MeasureString(label, Font);
             e.Graphics.DrawString(label, Font, Brushes.Black, node.Position.X - size.Width / 2, node.Position.Y - size.Height / 2);
         }
     }
 
+    // Tek bir aracin izledigi rota parcalarini ve toplam bilgisini tutar.
     private sealed class VehicleRoute
     {
         public string VehicleName { get; }
         public Color RouteColor { get; }
+
+        // Aracin su an bulundugu dugum.
         public int CurrentNodeId { get; private set; } = DepotId;
+
+        // Gidilen tum yol parcaciklarinin mesafe toplami.
         public double TotalDistance { get; private set; }
+
+        // Ozet metninde gosterilecek durak isimleri.
         public List<string> StopNames { get; } = new() { "Merkez" };
+
+        // Cizim icin yol dugum listeleri.
         public List<List<int>> DrawPaths { get; } = new();
 
         public VehicleRoute(string vehicleName, Color routeColor)
@@ -279,6 +326,7 @@ public sealed class Question4Form : Form
             RouteColor = routeColor;
         }
 
+        // Bir arac belirli bir hedefe giderken hesaplanan yol parcasi bu metotla eklenir.
         public void AddSegment(PathResult path, int destinationNodeId, bool addStopName = true)
         {
             if (path.Nodes.Count > 1)

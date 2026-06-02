@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AlgoritmaOdevleriWinForms")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f38be2906a3b4847d7b2874c0fa2dc40c4d4492")]
 [assembly: System.Reflection.AssemblyProductAttribute("AlgoritmaOdevleriWinForms")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AlgoritmaOdevleriWinForms")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

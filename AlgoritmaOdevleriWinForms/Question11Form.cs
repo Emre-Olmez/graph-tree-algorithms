@@ -2,19 +2,28 @@ using System.Drawing.Drawing2D;
 
 namespace AlgoritmaOdevleriWinForms;
 
+// Bir ag grafi uzerindeki kritik dugumleri bulan analiz formu.
 public sealed class Question11Form : Form
 {
+    // Ornek ag topolojisi burada tutulur.
     private readonly WeightedGraph _graph = new();
+
+    // Grafin cizildigi panel.
     private readonly CanvasPanel _canvas = new();
+
+    // Analiz sonucunun metin olarak gosterildigi alan.
     private readonly TextBox _outputTextBox = new();
+
+    // Articulation point olarak bulunan dugumler.
     private HashSet<int> _criticalNodes = new();
 
     public Question11Form()
     {
-        Text = "Soru 11 - Ağ Güvenliği Saldırı Analizi";
+        Text = "Soru 11 - AÄŸ GÃ¼venliÄŸi SaldÄ±rÄ± Analizi";
         StartPosition = FormStartPosition.CenterParent;
         Size = new Size(1000, 700);
 
+        // Form acildiginda ornek kurumsal ag kurulumu hazirlanir.
         BuildSampleNetwork();
 
         var topPanel = new FlowLayoutPanel
@@ -24,7 +33,7 @@ public sealed class Question11Form : Form
             Padding = new Padding(10)
         };
 
-        topPanel.Controls.Add(CreateButton("Kritik Düğümleri Bul", AnalyzeGraph));
+        topPanel.Controls.Add(CreateButton("Kritik DÃ¼ÄŸÃ¼mleri Bul", AnalyzeGraph));
 
         _outputTextBox.Dock = DockStyle.Bottom;
         _outputTextBox.Multiline = true;
@@ -39,19 +48,21 @@ public sealed class Question11Form : Form
         Controls.Add(topPanel);
     }
 
+    // Articulation point analizini calistirir.
     private void AnalyzeGraph()
     {
         _criticalNodes = _graph.FindArticulationPoints();
         var nodeNames = _criticalNodes.Select(id => _graph.Nodes[id].Name).OrderBy(x => x).ToList();
 
         _outputTextBox.Text =
-            "Kritik düğümler ağdan çıkarılırsa bazı alt ağlar erişilemez hale gelir." +
+            "Kritik dÃ¼ÄŸÃ¼mler aÄŸdan Ã§Ä±karÄ±lÄ±rsa bazÄ± alt aÄŸlar eriÅŸilemez hale gelir." +
             Environment.NewLine + Environment.NewLine +
-            "Bulunan kritik düğümler: " + (nodeNames.Count == 0 ? "Yok" : string.Join(", ", nodeNames));
+            "Bulunan kritik dÃ¼ÄŸÃ¼mler: " + (nodeNames.Count == 0 ? "Yok" : string.Join(", ", nodeNames));
 
         _canvas.Invalidate();
     }
 
+    // Buton kurulumunu tekrar etmemek icin yardimci metot.
     private Button CreateButton(string text, Action action)
     {
         var button = new Button
@@ -65,6 +76,7 @@ public sealed class Question11Form : Form
         return button;
     }
 
+    // Analiz edilecek ornek ag topolojisini kurar.
     private void BuildSampleNetwork()
     {
         var nodes = new[]
@@ -86,6 +98,8 @@ public sealed class Question11Form : Form
             _graph.AddNode(node);
         }
 
+        // Bazi bolgelerde dongu, bazi bolgelerde tek baglanti bulunur.
+        // Boylece kritik dugumler daha net gorulur.
         AddEdge(1, 2); AddEdge(2, 3); AddEdge(3, 1);
         AddEdge(3, 4);
         AddEdge(3, 5);
@@ -95,16 +109,19 @@ public sealed class Question11Form : Form
         AddEdge(8, 10);
     }
 
+    // Bu senaryoda agirlik onemsiz oldugu icin tum kenarlar 1 kabul edilir.
     private void AddEdge(int from, int to)
     {
         _graph.AddUndirectedEdge(from, to, 1);
     }
 
+    // Ag ve kritik dugumler renklerle gorsellestirilir.
     private void CanvasOnPaint(object? sender, PaintEventArgs e)
     {
         e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
         e.Graphics.Clear(Color.White);
 
+        // Once baglanti cizgileri cizilir.
         foreach (var edge in _graph.Edges)
         {
             var from = _graph.Nodes[edge.From].Position;
@@ -112,6 +129,7 @@ public sealed class Question11Form : Form
             e.Graphics.DrawLine(Pens.Gray, from, to);
         }
 
+        // Sonra dugumler cizilir; kritik olanlar kirmiziya yakin renkle boyanir.
         foreach (var node in _graph.Nodes.Values)
         {
             var rect = new RectangleF(node.Position.X - 22, node.Position.Y - 22, 44, 44);

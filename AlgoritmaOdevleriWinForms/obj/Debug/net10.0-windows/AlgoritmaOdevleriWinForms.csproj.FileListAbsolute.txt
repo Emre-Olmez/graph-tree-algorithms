@@ -1,0 +1,15 @@
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\bin\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.exe
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\bin\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.deps.json
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\bin\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.runtimeconfig.json
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\bin\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.dll
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\bin\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.pdb
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.AssemblyInfoInputs.cache
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.AssemblyInfo.cs
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.sourcelink.json
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.dll
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\refint\AlgoritmaOdevleriWinForms.dll
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.pdb
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\AlgoritmaOdevleriWinForms.genruntimeconfig.cache
+C:\Users\Emre\Desktop\graph-tree-algorithms\AlgoritmaOdevleriWinForms\obj\Debug\net10.0-windows\ref\AlgoritmaOdevleriWinForms.dll
