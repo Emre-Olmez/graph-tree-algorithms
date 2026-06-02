@@ -3,48 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\BinarySearchTree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\BinarySearchTree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\RedBlackTree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\RedBlackTree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question11Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\Question11Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question4Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\Question4Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question3Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\Question3Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question2Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\Question2Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question1Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\Question1Form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\GraphModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\GraphModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\CanvasPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\CanvasPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\AlgoritmaOdevleriWinForms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\AlgoritmaOdevleriWinForms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\GraphModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\GraphModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlgoritmaOdevleriWinForms\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,147 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RedBlackTree.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\RedBlackTree.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\RedBlackTree.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\RedBlackTree.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\RedBlackTree.cs",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Program.cs",
+              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\Program.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Program.cs",
+              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T09:58:59.928Z",
+              "WhenOpened": "2026-06-02T12:05:19.209Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Question11Form.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question11Form.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\Question11Form.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question11Form.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\Question11Form.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T09:58:58.691Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Question4Form.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question4Form.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\Question4Form.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question4Form.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\Question4Form.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T09:58:56.845Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Question3Form.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question3Form.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\Question3Form.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question3Form.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\Question3Form.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T09:58:52.648Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Question2Form.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question2Form.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\Question2Form.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question2Form.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\Question2Form.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAAANoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T09:57:12.126Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\MainForm.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\MainForm.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\MainForm.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\MainForm.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T09:55:25.587Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Question1Form.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question1Form.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\Question1Form.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\Question1Form.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\Question1Form.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T08:39:42.223Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
               "Title": "GraphModels.cs",
               "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\GraphModels.cs",
               "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\GraphModels.cs",
               "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\GraphModels.cs",
               "RelativeToolTip": "AlgoritmaOdevleriWinForms\\GraphModels.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T08:39:36.549Z"
+              "WhenOpened": "2026-06-02T11:45:35.68Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 1,
               "Title": "CanvasPanel.cs",
               "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\CanvasPanel.cs",
               "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\CanvasPanel.cs",
               "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\CanvasPanel.cs",
               "RelativeToolTip": "AlgoritmaOdevleriWinForms\\CanvasPanel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T08:39:33.024Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BinarySearchTree.cs",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\BinarySearchTree.cs",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\BinarySearchTree.cs",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\BinarySearchTree.cs",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\BinarySearchTree.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T08:39:24.105Z",
+              "WhenOpened": "2026-06-02T11:45:22.473Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AlgoritmaOdevleriWinForms.csproj",
-              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\AlgoritmaOdevleriWinForms.csproj",
-              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\AlgoritmaOdevleriWinForms.csproj",
-              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\AlgoritmaOdevleriWinForms.csproj",
-              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\AlgoritmaOdevleriWinForms.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-02T08:39:22.319Z"
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\MainForm.cs",
+              "RelativeDocumentMoniker": "AlgoritmaOdevleriWinForms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\graph-tree-algorithms\\AlgoritmaOdevleriWinForms\\MainForm.cs",
+              "RelativeToolTip": "AlgoritmaOdevleriWinForms\\MainForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T11:44:56.374Z"
             }
           ]
         }

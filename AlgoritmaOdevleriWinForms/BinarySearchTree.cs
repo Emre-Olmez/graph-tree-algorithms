@@ -22,7 +22,7 @@ public sealed class BstNode
 // Klasik Binary Search Tree islemlerini yurutur.
 public sealed class BinarySearchTree
 {
-    // Agacin baslangic noktasi kok dugumdur.
+    // Agacin baslangic noktasi kok" dugumdur.
     public BstNode? Root { get; private set; }
 
     // Tum agaci sifirlamak icin koku bos yapar.
